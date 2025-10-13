@@ -1,3 +1,4 @@
 - [[Gateway]]
 - [[Hotspot]]
+- [[Automated Context Determination]]
 - [[Chat]]
