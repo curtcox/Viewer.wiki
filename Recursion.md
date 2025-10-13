@@ -12,6 +12,9 @@ Or many calls could be needed.
 - to handle errors from running generated code
 - to judge the response quality
 - to fact/quality check the response
+- to decompose into parts
+- to identify appropriate tools
+- to use appropriate tools
 - to determine if it makes sense to try again
 - to pick the best response after doing some of the above multiple times
 - to guard against "forbidden" knowledge coming back 
