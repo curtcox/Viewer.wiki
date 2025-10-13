@@ -1,4 +1,10 @@
+# UI Patterns
 - [[Gateway]]
+- [[Chat]]
+
+# Implementation
 - [[Hotspot]]
 - [[Automated Context Determination]]
-- [[Chat]]
+
+# Both
+- [[Feedback UI]]
