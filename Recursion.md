@@ -13,6 +13,8 @@ Or many calls could be needed.
 - to judge the response quality
 - to fact/quality check the response
 - to decompose into parts
+- to research existing solutions
+- to make new tools
 - to identify appropriate tools
 - to use appropriate tools
 - to determine if it makes sense to try again
