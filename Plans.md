@@ -1,4 +1,6 @@
 Things on the radar that need to be addressed.
+- Help and UATs
+- further notions of variable CIDs?
 - Login -- probably WorkOS via abstraction to allow, others
 - Multi-user/org -- probably via base URL, so not just /stuff, but /org/stuff and /username/stuff
 - DSPy
