@@ -5,12 +5,13 @@ Things on the radar that need to be addressed.
 - Multi-user/org -- probably via base URL, so not just /stuff, but /org/stuff and /username/stuff
 - DSPy
 - Datastar
+- Skills
 - trace
 - chain
 - tree
 - history
 - repl
-- Mergrave
+- Mergrave / RLM
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
 - /form for all server
 - integrated tests for all servers
