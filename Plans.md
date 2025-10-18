@@ -6,6 +6,7 @@ Things on the radar that need to be addressed.
 - DSPy
 - Datastar
 - Skills
+- MCP
 - trace
 - chain
 - tree
