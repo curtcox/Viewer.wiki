@@ -1,4 +1,4 @@
-This repo is a place to explore the idea of hashes as pointers to content that can be shared and used to make more content.
+This repo is a place to explore the idea of [[hashes as pointers]] to content that can be shared and used to make more content.
 
 ```mermaid
 graph TD
