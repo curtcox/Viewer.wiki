@@ -1,6 +1,7 @@
 # UI Patterns
 - [[Gateway]]
 - [[Chat]]
+- [[Artifact]]
 
 # Implementation
 - [[Hotspot]]
