@@ -1,0 +1,1 @@
+Using a hash as an immutable pointer to content is commonly referred to as content addressable storage.
