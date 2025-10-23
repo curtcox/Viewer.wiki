@@ -1,5 +1,10 @@
 Things on the radar that need to be addressed.
 - Help and UATs
+- embed source CID in binaries
+- live split
+- server history as maps
+- server filter/chain/middleware/meta
+- context via LLM
 - further notions of variable CIDs?
 - Login -- probably WorkOS via abstraction to allow, others
 - Multi-user/org -- probably via base URL, so not just /stuff, but /org/stuff and /username/stuff
