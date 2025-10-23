@@ -13,7 +13,7 @@ Things on the radar that need to be addressed.
 - history
 - repl
 - [elm](https://guide.elm-lang.org/install/elm.html) (more immutable front end) Since elm is compiled, there is no need to support compiling if you have access to the compiled CID.
-- unison (more immutable back end)
+- [unison](https://www.unison-lang.org/) (more immutable back end) Not porting away from Python, just easy support for unison servers.
 - Mergrave / RLM
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
 - /form for all server
