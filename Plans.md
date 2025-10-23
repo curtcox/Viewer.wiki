@@ -12,6 +12,8 @@ Things on the radar that need to be addressed.
 - tree
 - history
 - repl
+- elm (more immutable front end)
+- unison (more immutable back end)
 - Mergrave / RLM
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
 - /form for all server
