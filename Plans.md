@@ -12,7 +12,7 @@ Things on the radar that need to be addressed.
 - tree
 - history
 - repl
-- elm (more immutable front end)
+- [elm](https://guide.elm-lang.org/install/elm.html) (more immutable front end) Since elm is compiled, there is no need to support compiling if you have access to the compiled CID.
 - unison (more immutable back end)
 - Mergrave / RLM
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
