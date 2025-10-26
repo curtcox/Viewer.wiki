@@ -1,5 +1,7 @@
 Things on the radar that need to be addressed.
 - Help and UATs
+- home screen
+- dark mode (CSS)
 - embed source CID in binaries
 - live split
 - server history as maps
@@ -27,3 +29,8 @@ Things on the radar that need to be addressed.
 - docs
 - examples
 - user supplied keys
+- CID literals
+- Cache poisoning
+  - Money
+  - Blockchain
+  - Cross validate between servers
