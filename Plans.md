@@ -5,6 +5,8 @@ Things on the radar that need to be addressed.
 - embed source CID in binaries
 - live split
 - URL builder autocomplete
+- voice support
+- assist from AI interpretation of screen capture
 - server history as maps
 - server filter/chain/middleware/meta
 - context via LLM
@@ -26,7 +28,7 @@ Things on the radar that need to be addressed.
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
 - /form for all server
 - integrated tests for all servers
-- video
+- video to explain concepts
 - docs
 - examples
 - user supplied keys
