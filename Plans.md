@@ -4,6 +4,7 @@ Things on the radar that need to be addressed.
 - dark mode (CSS)
 - embed source CID in binaries
 - live split
+- URL builder autocomplete
 - server history as maps
 - server filter/chain/middleware/meta
 - context via LLM
