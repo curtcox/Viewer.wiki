@@ -3,6 +3,7 @@ Things on the radar that need to be addressed.
 - home screen
 - dark mode (CSS)
 - embed source CID in binaries
+- unify servers and templates. A template is just a server that isn't currently mounted.
 - adding and deleting templates (add from servers)
 - live split
 - URL builder autocomplete
