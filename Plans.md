@@ -3,6 +3,7 @@ Things on the radar that need to be addressed.
 - home screen
 - dark mode (CSS)
 - embed source CID in binaries
+- adding and deleting templates (add from servers)
 - live split
 - URL builder autocomplete
 - voice support
