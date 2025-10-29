@@ -2,6 +2,7 @@ Things on the radar that need to be addressed.
 - Help and UATs
 - home screen
 - dark mode (CSS)
+- well defined API for things like darkmode toggle switch and servers creating and editing servers
 - embed source CID in binaries
 - unify servers and templates. A template is just a server that isn't currently mounted.
 - adding and deleting templates (add from servers)
