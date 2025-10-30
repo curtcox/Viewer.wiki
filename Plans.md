@@ -26,7 +26,9 @@ Things on the radar that need to be addressed.
 - DSPy
 - Datastar
 - Skills
-- MCP
+- MCP client, server
+- llms.txt
+- robots.txt
 - trace
 - chain
 - tree
