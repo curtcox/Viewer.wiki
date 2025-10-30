@@ -2,6 +2,8 @@ Things on the radar that need to be addressed.
 - Help and UATs
 - home screen
 - dark mode (CSS)
+- tags
+- HTML & CSS lint
 - cron
 - message to the future
 - message to the past
