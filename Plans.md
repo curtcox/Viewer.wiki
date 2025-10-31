@@ -1,6 +1,7 @@
 Things on the radar that need to be addressed.
 - Help and UATs
 - better screenshot support
+- wiki server side includes
 - home screen
 - dark mode (CSS)
 - tags
