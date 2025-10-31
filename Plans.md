@@ -1,5 +1,6 @@
 Things on the radar that need to be addressed.
 - Help and UATs
+- better screenshot support
 - home screen
 - dark mode (CSS)
 - tags
@@ -37,7 +38,7 @@ Things on the radar that need to be addressed.
 - [elm](https://guide.elm-lang.org/install/elm.html) (more immutable front end) Since elm is compiled, there is no need to support compiling if you have access to the compiled CID.
 - [unison](https://www.unison-lang.org/) (more immutable back end) Not porting away from Python, just easy support for unison servers.
 - Mergrave / RLM
-- a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ 
+- a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ including query parameters
 - /form for all server
 - integrated tests for all servers
 - video to explain concepts
@@ -45,6 +46,7 @@ Things on the radar that need to be addressed.
 - examples
 - user supplied keys
 - CID literals
+- external CID stores
 - Data URL export
 - Cache poisoning
   - Money
