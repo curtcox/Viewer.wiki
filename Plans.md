@@ -1,5 +1,9 @@
 Things on the radar that need to be addressed.
 - complete GitHub integration
+  - as a user, I want to be able to associate my server state with version control so that I can easily accept and distribute changes
+  - as a developer, I want to be able to distribute changes by updating a branch
+  - as a user, I want to be able to easily run an arbitrary SHA
+  - as a user, I want to be able to make and share changes via the app
 - CLI gateway like for NAT, git, gcloud, etc..
 - examples directory out of the box
 - Help and UATs
