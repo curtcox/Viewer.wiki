@@ -4,6 +4,8 @@ Things on the radar that need to be addressed.
   - as a developer, I want to be able to distribute changes by updating a branch
   - as a user, I want to be able to easily run an arbitrary SHA
   - as a user, I want to be able to make and share changes via the app
+- integrate signing and trusted sources, so that I can use origin as an indicator of safety
+- integrate automated auditing, so there are clear safety warnings
 - CLI gateway like for NAT, git, gcloud, etc..
 - examples directory out of the box
 - Help and UATs
