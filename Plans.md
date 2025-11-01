@@ -1,4 +1,7 @@
 Things on the radar that need to be addressed.
+- complete GitHub integration
+- CLI gateway like for NAT, git, gcloud, etc..
+- examples directory out of the box
 - Help and UATs
 - better screenshot support
 - wiki server side includes
