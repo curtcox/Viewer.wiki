@@ -1,4 +1,7 @@
 Things on the radar that need to be addressed.
+
+# To Do
+
 - complete GitHub integration
   - as a user, I want to be able to associate my server state with version control so that I can easily accept and distribute changes
   - as a developer, I want to be able to distribute changes by updating a branch
@@ -13,7 +16,7 @@ Things on the radar that need to be addressed.
 - wiki server side includes
 - home screen
 - dark mode (CSS)
-- tags
+- tags (actually just support variables as tags)
 - HTML & CSS lint
 - cron
 - message to the future
@@ -55,10 +58,13 @@ Things on the radar that need to be addressed.
 - docs
 - examples
 - user supplied keys
-- CID literals
 - external CID stores
 - Data URL export
-- Cache poisoning
+- Cache poisoning is probably not a real concern even in extreme success (YAGNI)
   - Money
+  - Bigger CIDs
   - Blockchain
   - Cross validate between servers
+
+# Done
+- CID literals
