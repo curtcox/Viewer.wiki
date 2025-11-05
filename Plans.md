@@ -10,6 +10,9 @@ Things on the radar that need to be addressed.
 - integrate signing and trusted sources, so that I can use origin as an indicator of safety
 - integrate automated auditing, so there are clear safety warnings
 - CLI gateway like for NAT, git, gcloud, etc..
+- cron
+- ntfy
+- interactive URL builder page
 - examples directory out of the box
 - Help and UATs
 - better screenshot support
