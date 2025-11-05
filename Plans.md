@@ -4,6 +4,7 @@ Things on the radar that need to be addressed.
 
 - snapshots for backup
 - import name resolution
+- shells -- nat, bash
 - complete GitHub integration
   - as a user, I want to be able to associate my server state with version control so that I can easily accept and distribute changes
   - as a developer, I want to be able to distribute changes by updating a branch
