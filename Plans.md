@@ -2,6 +2,7 @@ Things on the radar that need to be addressed.
 
 # To Do
 
+- import/export history
 - snapshots for backup
 - import name resolution
 - shells -- nat, bash
