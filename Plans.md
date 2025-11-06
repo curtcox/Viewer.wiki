@@ -71,6 +71,7 @@ Things on the radar that need to be addressed.
 - user supplied keys
 - external CID stores
 - Data URL export
+- context maps -- in practice CIDs could much shorter and still unique. A CID could specify a short form dictionary.
 - Cache poisoning is probably not a real concern even in extreme success (YAGNI)
   - Money
   - Bigger CIDs
