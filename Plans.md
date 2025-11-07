@@ -22,6 +22,7 @@ Things on the radar that need to be addressed.
 - cron
 - ntfy
 - interactive URL builder page
+- URL as pipeline with breadcrumbs
 - examples directory out of the box
 - Help and UATs
 - better screenshot support
