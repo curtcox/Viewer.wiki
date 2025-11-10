@@ -2,7 +2,6 @@ Things on the radar that need to be addressed.
 
 # To Do
 
-- https://github.com/KarthikShivasankar/python_smells_detector
 - import/export history
 - meta (CID) in the first comment line - tests, tunable params, evals, whatever
 - one shot run from URL
@@ -82,4 +81,5 @@ Things on the radar that need to be addressed.
   - Cross validate between servers
 
 # Done
+- https://github.com/KarthikShivasankar/python_smells_detector
 - CID literals
