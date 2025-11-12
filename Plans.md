@@ -8,6 +8,7 @@ Things on the radar that need to be addressed.
 - export to one shot run from filesystem
 - /zip /unzip support - as a user, I want to be able to run code from the filesystem
 - graphviz, gnuplot, jq
+- manim
 - snapshots for backup
 - import name resolution
 - shells -- nat, bash
