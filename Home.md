@@ -24,6 +24,7 @@ There are three basic problems with the current friendly web UI (ChatGPT/Claude/
 - It doesn't necessarily give users a way of publishing conversations. When it does, it doesn't offer any promise of durability. I want to be able to publish conversations and know they will be there for years.
 - Tool use can be like cooking with boxing gloves. This is especially true when doing things like image generation where a model is constructing a prompt for another model to produce an image. Being able to see and tweak the inner conversation would be really helpful.
 - Vendors only support easily mixing and matching at the API level. At the web UI chat level they have limited to no support for each other.
+- This is my take on the Unix philosophy applied to URLs having the potential to be small programs that can be easily shared and recomposed as needed.
 
 # See
 - [[Ideas]]
