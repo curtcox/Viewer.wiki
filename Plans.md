@@ -5,6 +5,8 @@ Things on the radar that need to be addressed.
 - import/export history
 - meta (CID) in the first comment line - tests, tunable params, evals, whatever
 - one shot run from URL
+- import from nginx/caddy/doorman
+- otel support
 - export to one shot run from filesystem
 - /zip /unzip support - as a user, I want to be able to run code from the filesystem
 - graphviz, gnuplot, jq
