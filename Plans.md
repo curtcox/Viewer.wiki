@@ -11,6 +11,7 @@ Things on the radar that need to be addressed.
 - /zip /unzip support - as a user, I want to be able to run code from the filesystem
 - graphviz, gnuplot, jq
 - manim
+- slidev
 - snapshots for backup
 - import name resolution
 - shells -- nat, bash
