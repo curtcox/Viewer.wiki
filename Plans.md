@@ -4,6 +4,7 @@ Things on the radar that need to be addressed.
 
 - import/export history
 - crawl site or API
+- for each, find, filter, and other stream stuff
 - meta (CID) in the first comment line - tests, tunable params, evals, whatever
 - one shot run from URL
 - import from nginx/caddy/doorman
