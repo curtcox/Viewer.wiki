@@ -3,6 +3,7 @@ Things on the radar that need to be addressed.
 # To Do
 
 - import/export history
+- crawl site or API
 - meta (CID) in the first comment line - tests, tunable params, evals, whatever
 - one shot run from URL
 - import from nginx/caddy/doorman
