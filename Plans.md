@@ -3,6 +3,7 @@ Things on the radar that need to be addressed.
 # To Do
 
 - import/export history
+- .yml, .toon
 - crawl site or API
 - for each, find, filter, and other stream stuff
 - meta (CID) in the first comment line - tests, tunable params, evals, whatever
