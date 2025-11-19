@@ -80,6 +80,8 @@ Things on the radar that need to be addressed.
 - docs
 - examples
 - user supplied keys
+- continuations
+- compound alias and server compression
 - external CID stores
 - Data URL export
 - context maps -- in practice CIDs could much shorter and still unique. A CID could specify a short form dictionary.
