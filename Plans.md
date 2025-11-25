@@ -55,6 +55,7 @@ Things on the radar that need to be addressed.
 - assist from AI interpretation of screen capture
 - server history as maps
 - server filter/chain/middleware/meta
+- UI render over AIglet
 - context via LLM
 - further notions of variable CIDs?
 - Login -- probably WorkOS via abstraction to allow, others
