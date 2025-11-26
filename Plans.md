@@ -2,6 +2,8 @@ Things on the radar that need to be addressed.
 
 # To Do
 
+- HRX
+- CID to a file tree
 - downward
 - app to git
 - git to app
