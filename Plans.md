@@ -2,6 +2,7 @@ Things on the radar that need to be addressed.
 
 # To Do
 
+- downward
 - app to git
 - git to app
 - import/export history
