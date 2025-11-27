@@ -32,7 +32,7 @@ Things on the radar that need to be addressed.
 - integrate automated auditing, so there are clear safety warnings
 - CLI gateway like for NAT, git, gcloud, etc..
 - cron
-- ntfy
+- queue: ntfy, rabbit MQ
 - interactive URL builder page
 - URL as pipeline with breadcrumbs
 - examples directory out of the box
