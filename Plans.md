@@ -3,6 +3,7 @@ Things on the radar that need to be addressed.
 # To Do
 
 - HRX
+- support secrets from cookies
 - CID to a file tree
 - downward
 - app to git
