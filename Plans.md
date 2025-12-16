@@ -2,6 +2,7 @@ Things on the radar that need to be addressed.
 
 # To Do
 
+- shiny, streamlit, taipy, gradio
 - DB/JDBC URL support
 - PHP
 - HRX
