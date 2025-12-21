@@ -1,0 +1,16 @@
+- builtins /, /help, /aliases, /servers, /variables, /secrets
+- CIDS
+- 404
+- implicit
+- auto main
+- left to right
+- pipelines
+- piping
+- value versus execution
+- servers
+- literals
+- args
+- segment args
+- coproc
+- conditionals
+- reactive stream
