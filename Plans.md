@@ -6,8 +6,6 @@ Things on the radar that need to be addressed.
 - DB/JDBC URL support
 - PHP
 - HRX
-- support secrets from cookies
-- CID to a file tree
 - downward
 - app to git
 - git to app
@@ -100,5 +98,7 @@ Things on the radar that need to be addressed.
   - Cross validate between servers
 
 # Done
+- support secrets from cookies
+- CID to a file tree
 - https://github.com/KarthikShivasankar/python_smells_detector
 - CID literals
