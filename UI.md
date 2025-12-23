@@ -1,0 +1,11 @@
+# UI frameworks to implement
+- chat
+  - serial
+  - transcript
+  - tree
+- JSON hypertext
+  - with just links
+  - with added navigation prompt
+  - with added state variables
+  - with domain specific UI overlay
+- input graph (Knime) 
