@@ -59,7 +59,7 @@ Things on the radar that need to be addressed.
 - URL builder autocomplete
 - voice support
 - assist from AI interpretation of screen capture
-- server history as maps
+- server history as maps. maps as test doubles. auto history capture to maps.
 - server filter/chain/middleware/meta
 - UI render over AIglet
 - context via LLM
