@@ -1,7 +1,9 @@
 Things on the radar that need to be addressed.
 
 # To Do
-
+- ffmpeg
+- llm ollama
+- https://github.com/gptscript-ai/gptscript
 - https://github.com/johnlindquist/mdflow https://mdflow.dev/
 - backlinks for source. How was this page produced?
 - coproc
