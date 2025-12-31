@@ -1,6 +1,9 @@
 Things on the radar that need to be addressed.
 
 # To Do
+- Adaptive Cards, A2UI
+- hexdump
+- boop
 - ffmpeg
 - llm ollama
 - https://github.com/gptscript-ai/gptscript
