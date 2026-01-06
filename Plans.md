@@ -2,6 +2,7 @@ Things on the radar that need to be addressed.
 
 # To Do
 - Adaptive Cards, A2UI
+- URL ref/deref
 - hexdump
 - boop
 - ffmpeg
