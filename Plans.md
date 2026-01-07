@@ -87,7 +87,8 @@ Things on the radar that need to be addressed.
 - repl
 - [elm](https://guide.elm-lang.org/install/elm.html) (more immutable front end) Since elm is compiled, there is no need to support compiling if you have access to the compiled CID.
 - [unison](https://www.unison-lang.org/) (more immutable back end) Not porting away from Python, just easy support for unison servers.
-- Mergrave / RLM
+- Mergrave / RLM / Some sort of agent wrapper composition 
+- [AgentFS](https://turso.tech/blog/agentfs)
 - a documented answer for composing server pipelines like format | JSON and JSON | glom | link which probably become /json/format and /link/glom/ including query parameters
 - /form for all server
 - integrated tests for all servers
