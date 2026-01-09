@@ -1,6 +1,7 @@
 Things on the radar that need to be addressed.
 
 # To Do
+- OpenAPI/Swagger
 - Adaptive Cards, A2UI
 - URL ref/deref
 - hexdump
@@ -34,6 +35,7 @@ Things on the radar that need to be addressed.
 - snapshots for backup
 - import name resolution
 - shells -- nat, bash
+- nat tools should be reasonably interchangeable with servers
 - complete GitHub integration
   - as a user, I want to be able to associate my server state with version control so that I can easily accept and distribute changes
   - as a developer, I want to be able to distribute changes by updating a branch
