@@ -10,6 +10,7 @@ Things on the radar that need to be addressed.
 - llm ollama
 - https://github.com/gptscript-ai/gptscript
 - https://github.com/johnlindquist/mdflow https://mdflow.dev/
+- https://www.prose.md/
 - backlinks for source. How was this page produced?
 - coproc
 - shiny, streamlit, taipy, gradio
